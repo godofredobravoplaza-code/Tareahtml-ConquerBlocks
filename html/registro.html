@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Conquer Academy</title>
+    <meta name="description" content="Regístrate en Conquer Academy para acceder a nuestros cursos.">
+</head>
+<body>
+    <header>
+        <img src="../img/logo.png" alt="Logotipo Conquer Academy" width="150">
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="quienes_somos.html">Quiénes somos</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>Formulario de Registro</h1>
+        <form action="#" method="POST">
+            <div>
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <br>
+            <div>
+                <label for="fecha_nacimiento">Fecha de nacimiento:</label>
+                <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+            </div>
+            <br>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <br>
+            <div>
+                <label for="direccion">Dirección:</label>
+                <input type="text" id="direccion" name="direccion">
+            </div>
+            <br>
+            <div>
+                <label for="web">Página web:</label>
+                <input type="url" id="web" name="web">
+            </div>
+            <br>
+            <div>
+                <label for="foto">Foto:</label>
+                <input type="file" id="foto" name="foto" accept="image/*">
+            </div>
+            <br>
+            <div>
+                <label for="biografia">Biografía:</label>
+                <textarea id="biografia" name="biografia" rows="5" cols="30"></textarea>
+            </div>
+            <br>
+            <button type="submit">Registrarse</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Conquer Academy. Todos los derechos reservados.</p>
+        <a href="aviso_legal.html">Aviso Legal</a>
+    </footer>
+</body>
+</html>
